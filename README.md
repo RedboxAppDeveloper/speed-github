@@ -52,36 +52,36 @@ Or you can choose to copy the following content into your hosts file, and manual
 ```
 # Gennerate by Speed-github
 185.199.109.215                github.githubassets.com
-140.82.112.22                  central.github.com
+140.82.114.22                  central.github.com
 185.199.111.133                desktop.githubusercontent.com
-185.199.108.133                camo.githubusercontent.com
-185.199.111.133                github.map.fastly.net
-146.75.41.194                  github.global.ssl.fastly.net
-48.200.82.112                  gist.github.com
-185.199.110.153                github.io
-48.200.82.112                  github.com
-20.29.134.17                   api.github.com
-185.199.109.133                raw.githubusercontent.com
+185.199.110.133                camo.githubusercontent.com
+185.199.108.133                github.map.fastly.net
+151.101.161.194                github.global.ssl.fastly.net
+140.82.113.3                   gist.github.com
+185.199.108.153                github.io
+140.82.113.3                   github.com
+4.249.131.166                  api.github.com
+185.199.111.133                raw.githubusercontent.com
 185.199.110.133                user-images.githubusercontent.com
-185.199.109.133                favicons.githubusercontent.com
+185.199.108.133                favicons.githubusercontent.com
 185.199.108.133                avatars5.githubusercontent.com
-185.199.110.133                avatars4.githubusercontent.com
-185.199.109.133                avatars3.githubusercontent.com
-185.199.109.133                avatars2.githubusercontent.com
-185.199.108.133                avatars1.githubusercontent.com
+185.199.108.133                avatars4.githubusercontent.com
+185.199.111.133                avatars3.githubusercontent.com
+185.199.108.133                avatars2.githubusercontent.com
+185.199.109.133                avatars1.githubusercontent.com
 185.199.109.133                avatars0.githubusercontent.com
-185.199.109.133                avatars.githubusercontent.com
-20.29.134.24                   codeload.github.com
-16.15.212.53                   github-cloud.s3.amazonaws.com
-16.15.230.34                   github-com.s3.amazonaws.com
-16.182.106.106                 github-production-release-asset-2e65be.s3.amazonaws.com
-52.217.165.114                 github-production-user-asset-6210df.s3.amazonaws.com
-16.182.32.2                    github-production-repository-file-5c1aeb.s3.amazonaws.com
-185.199.110.153                githubstatus.com
-140.82.114.17                  github.community
+185.199.110.133                avatars.githubusercontent.com
+140.82.113.9                   codeload.github.com
+16.15.245.171                  github-cloud.s3.amazonaws.com
+16.15.212.27                   github-com.s3.amazonaws.com
+16.15.252.88                   github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.252.105                  github-production-user-asset-6210df.s3.amazonaws.com
+16.15.199.6                    github-production-repository-file-5c1aeb.s3.amazonaws.com
+185.199.108.153                githubstatus.com
+140.82.113.17                  github.community
 185.199.108.133                media.githubusercontent.com
 
 
-# Last modified 2026-12-26 07:47:49
+# Last modified 2026-12-26 13:17:49
 # Star repo at https://github.com/jvxiao/speed-github
 ```
